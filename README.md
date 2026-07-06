@@ -1,7 +1,6 @@
 # Makemore
 
-A from-scratch exploration of autoregressive character-level language models, following Andrej Karpathy's [makemore series](https://github.com/karpathy/makemore). Built with PyTorch.
-
+A from-scratch exploration of autoregressive character-level language models
 ## Overview
 
 This repo contains five Jupyter notebooks that progressively build up a character-level language model:
@@ -45,7 +44,3 @@ Start with `makemore_part1_bigrams.ipynb` and work your way forward.
 - [PyTorch](https://pytorch.org)
 - [Matplotlib](https://matplotlib.org)
 - [Jupyter](https://jupyter.org)
-
-## Acknowledgements
-
-Inspired by [Andrej Karpathy's makemore](https://github.com/karpathy/makemore) and built while following his [Zero to Hero](https://karpathy.ai/zero-to-hero.html) series.
